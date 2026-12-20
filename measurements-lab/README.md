@@ -1,10 +1,11 @@
-# Лабораторія вимірювань (Tinkercad)
+<img width="1912" height="847" alt="image" src="https://github.com/user-attachments/assets/18155541-a8e4-49b1-bef5-97e6a28977a2" /># Лабораторія вимірювань (Tinkercad)
 
 ## 1. Послідовне коло
 
 Схема: батарея 9 В, послідовно R1 = 1 кОм і R2 = 2 кОм.
 
-![Схема](series-circuit.png)
+![Схема]<img width="1912" height="847" alt="image" src="https://github.com/user-attachments/assets/3dc9dd58-f7a9-4ae7-b8c7-cc44ab0a6794" />
+
 
 | Величина | Розрахунок | Вимір у Tinkercad | Збіг |
 |---|---|---|---|
